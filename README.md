@@ -1,6 +1,6 @@
 # When can we trust an ageing clock?
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iRosses-omics/ageing-clock-disagreement/blob/main/clock_trust.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iMaryam-omics/ageing-clock-disagreement/blob/main/clock_trust.ipynb)
 
 Different epigenetic clocks often give different ages for the same person.
 This project asks: **does that disagreement tell us when an estimate should not be trusted, and can we use it to give every person a reliable uncertainty interval?**
